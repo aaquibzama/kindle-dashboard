@@ -1,0 +1,28 @@
+# Machine-local settings and deployment records
+/.local/
+/backups/
+/settings/
+/.koreader/
+.env
+.env.*
+*.local
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Credentials and device data
+.ssh/
+.aws/
+.agents/
+.codex/
+*.pem
+*.key
+known_hosts*
+authorized_keys*
+id_rsa*
+id_ed25519*
+settings.reader.lua
+personaldashboard-weather.json
+personaldashboard-air-quality.json
+gold_rates.json
